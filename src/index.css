@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", "Georgia", serif;
+  --font-sans: "Inter", sans-serif;
+  
+  --color-spa-pink-soft: #fff7fb;
+  --color-spa-pink-medium: #ff9ed2;
+  --color-spa-pink-vibrant: #FC46AA;
+  --color-spa-ink: #3d2b2b;
+  --color-spa-gold: #c49a6c;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-spa-pink-soft text-spa-ink;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif text-spa-pink-vibrant font-medium;
+  }
+}
+
+.premium-gradient {
+  background: linear-gradient(135deg, #fff7fb 0%, #ffcce6 100%);
+}
+
+.neumorphic-shadow {
+  box-shadow: 4px 4px 10px rgba(190, 150, 170, 0.2), -4px -4px 10px rgba(255, 255, 255, 0.8);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.arch-top {
+  border-radius: 120px 120px 0 0;
+}
